@@ -421,3 +421,5 @@ html{scroll-behavior:smooth}
 .lightbox__nav--prev{left:clamp(8px,2vw,28px)}
 .lightbox__nav--next{right:clamp(8px,2vw,28px)}
 .lightbox__count{position:absolute;bottom:max(16px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);color:#fff;font-size:.85rem;letter-spacing:.12em}
+/* "Não achou o seu modelo?" no celular: arco mais suave e texto dentro da borda */
+@media(max-width:720px){.nofind{border-radius:90px 90px 24px 24px;padding:40px 22px 26px}.nofind h3{font-size:1.45rem}}
